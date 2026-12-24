@@ -1,0 +1,39 @@
+{
+  "name": "TimelessMap basemaps",
+  "source": "https://github.com/aourednik/historical-basemaps",
+  "attribution": "Historical basemap data from aourednik/historical-basemaps (GPL-3.0).",
+  "generated_at": "2026-12-24T04:25:10.017Z",
+  "snapshots": [
+    {
+      "year": 1815,
+      "file": "/data/world_1815.geojson",
+      "source_file": "world_1815.geojson",
+      "feature_count": 437
+    },
+    {
+      "year": 1914,
+      "file": "/data/world_1914.geojson",
+      "source_file": "world_1914.geojson",
+      "feature_count": 178
+    },
+    {
+      "year": 1938,
+      "file": "/data/world_1938.geojson",
+      "source_file": "world_1938.geojson",
+      "feature_count": 252
+    },
+    {
+      "year": 1945,
+      "file": "/data/world_1945.geojson",
+      "source_file": "world_1945.geojson",
+      "feature_count": 229
+    },
+    {
+      "year": 2010,
+      "file": "/data/world_2010.geojson",
+      "source_file": "world_2010.geojson",
+      "feature_count": 239
+    }
+  ],
+  "errors": []
+}
